@@ -1,0 +1,15 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+terraform.tfstate.lock.info
+
+# Sensitive data
+*.secret
+*.pem
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
